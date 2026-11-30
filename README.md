@@ -1,12 +1,15 @@
-# Introduction to HPC in the Cloud
+# Nimbus User Documentation
 
+Nimbus is the cloud-based High Performance Computing (HPC) service at the University of Bath, provided by the Research Computing Team (DDaT).
 
-(C) 2021 Conn O'Rourke (cor22@bath.ac.uk), Rsearch Software Engineer, University Bath
+This repository contains the Nimbus user documentation, covering access to the service, computing resources, software, storage, file transfers and job submission.
 
-This repository contains the lesson 'Introduction to Nimbus', an introduction to Nimbus: the HPC in the cloud environment at the University of Bath provided by the Research Computing Team.
+## Access the documentation
 
-The lesson is delivered in the jupyter notebooks based build system developed by Jack Betteridge and James Grant for Advancing Research Computing at University of Bath.
+[Nimbus User Documentation](https://research-software-skills-bath.github.io/intro_nimbus_hpc/)
 
-## Changes
+We recommend bookmarking the documentation page for future reference and updates.
 
-    
+## Acknowledgements
+
+Originally developed by Conn O’Rourke (2021), using the Jupyter notebook-based build system developed by Jack Betteridge and James Grant at the University of Bath.
